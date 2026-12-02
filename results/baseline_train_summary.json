@@ -1,0 +1,20 @@
+{
+  "model": "baseline",
+  "seed": 42,
+  "parameters": 620362,
+  "best_epoch": 32,
+  "best_val_accuracy": 0.7852,
+  "epochs_ran": 44,
+  "training_seconds": 578.0881929000025,
+  "batch_size": 256,
+  "initial_lr": 0.1,
+  "weight_decay": 0.0005,
+  "label_smoothing": 0.0,
+  "optimizer": "SGD(momentum=0.9, nesterov=True)",
+  "scheduler": "CosineAnnealingLR(T_max=50, eta_min=1e-5)",
+  "early_stopping_patience": 12,
+  "train_size": 45000,
+  "val_size": 5000,
+  "test_size": 10000,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

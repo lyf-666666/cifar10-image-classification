@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# 数据集与模型权重不上传
+data/
+checkpoints/
+*.pth
+
+# 系统文件
+.DS_Store
+Thumbs.db

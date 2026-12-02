@@ -1,0 +1,54 @@
+﻿设备: cuda
+显卡: NVIDIA GeForce RTX 5060 Laptop GPU
+模型参数量: 2,820,650
+Epoch 01/50 | train loss 1.8826, acc 0.3436 | val loss 1.5749, acc 0.5146 | lr 0.10000 | 53.8s
+Epoch 02/50 | train loss 1.4848, acc 0.5520 | val loss 1.3005, acc 0.6388 | lr 0.09990 | 37.0s
+Epoch 03/50 | train loss 1.2859, acc 0.6473 | val loss 1.2542, acc 0.6656 | lr 0.09961 | 37.9s
+Epoch 04/50 | train loss 1.1761, acc 0.7005 | val loss 1.1569, acc 0.7062 | lr 0.09911 | 37.0s
+Epoch 05/50 | train loss 1.1062, acc 0.7349 | val loss 1.0315, acc 0.7628 | lr 0.09843 | 37.2s
+Epoch 06/50 | train loss 1.0564, acc 0.7567 | val loss 1.0358, acc 0.7646 | lr 0.09755 | 37.0s
+Epoch 07/50 | train loss 1.0219, acc 0.7722 | val loss 0.9431, acc 0.7984 | lr 0.09649 | 37.8s
+Epoch 08/50 | train loss 0.9949, acc 0.7854 | val loss 0.9620, acc 0.8062 | lr 0.09524 | 37.3s
+Epoch 09/50 | train loss 0.9730, acc 0.7950 | val loss 0.9367, acc 0.8046 | lr 0.09382 | 37.2s
+Epoch 10/50 | train loss 0.9495, acc 0.8029 | val loss 1.0695, acc 0.7562 | lr 0.09222 | 37.2s
+Epoch 11/50 | train loss 0.9345, acc 0.8099 | val loss 0.9982, acc 0.7858 | lr 0.09045 | 36.7s
+Epoch 12/50 | train loss 0.9188, acc 0.8180 | val loss 0.8567, acc 0.8434 | lr 0.08853 | 40.3s
+Epoch 13/50 | train loss 0.9080, acc 0.8251 | val loss 0.8564, acc 0.8440 | lr 0.08645 | 38.1s
+Epoch 14/50 | train loss 0.8925, acc 0.8291 | val loss 0.8880, acc 0.8288 | lr 0.08423 | 40.3s
+Epoch 15/50 | train loss 0.8836, acc 0.8344 | val loss 0.8778, acc 0.8336 | lr 0.08187 | 37.4s
+Epoch 16/50 | train loss 0.8743, acc 0.8372 | val loss 0.8368, acc 0.8564 | lr 0.07939 | 38.2s
+Epoch 17/50 | train loss 0.8611, acc 0.8427 | val loss 0.8839, acc 0.8334 | lr 0.07679 | 42.2s
+Epoch 18/50 | train loss 0.8544, acc 0.8464 | val loss 0.9051, acc 0.8222 | lr 0.07409 | 40.6s
+Epoch 19/50 | train loss 0.8443, acc 0.8512 | val loss 0.8409, acc 0.8512 | lr 0.07129 | 38.4s
+Epoch 20/50 | train loss 0.8363, acc 0.8538 | val loss 0.8232, acc 0.8578 | lr 0.06841 | 37.9s
+Epoch 21/50 | train loss 0.8256, acc 0.8573 | val loss 0.7925, acc 0.8718 | lr 0.06545 | 41.2s
+Epoch 22/50 | train loss 0.8195, acc 0.8624 | val loss 0.8286, acc 0.8574 | lr 0.06244 | 38.9s
+Epoch 23/50 | train loss 0.8127, acc 0.8658 | val loss 0.8317, acc 0.8592 | lr 0.05937 | 44.0s
+Epoch 24/50 | train loss 0.8041, acc 0.8686 | val loss 0.7924, acc 0.8714 | lr 0.05627 | 46.9s
+Epoch 25/50 | train loss 0.7934, acc 0.8736 | val loss 0.7995, acc 0.8648 | lr 0.05314 | 38.7s
+Epoch 26/50 | train loss 0.7848, acc 0.8764 | val loss 0.7541, acc 0.8850 | lr 0.05000 | 40.0s
+Epoch 27/50 | train loss 0.7736, acc 0.8833 | val loss 0.7801, acc 0.8772 | lr 0.04687 | 39.4s
+Epoch 28/50 | train loss 0.7647, acc 0.8865 | val loss 0.7842, acc 0.8760 | lr 0.04374 | 39.4s
+Epoch 29/50 | train loss 0.7570, acc 0.8893 | val loss 0.7590, acc 0.8862 | lr 0.04064 | 40.1s
+Epoch 30/50 | train loss 0.7485, acc 0.8938 | val loss 0.7316, acc 0.8990 | lr 0.03757 | 44.7s
+Epoch 31/50 | train loss 0.7366, acc 0.8982 | val loss 0.7269, acc 0.8966 | lr 0.03456 | 41.2s
+Epoch 32/50 | train loss 0.7264, acc 0.9032 | val loss 0.7618, acc 0.8902 | lr 0.03160 | 40.0s
+Epoch 33/50 | train loss 0.7178, acc 0.9073 | val loss 0.7110, acc 0.9064 | lr 0.02872 | 37.6s
+Epoch 34/50 | train loss 0.7093, acc 0.9093 | val loss 0.7199, acc 0.9056 | lr 0.02592 | 38.0s
+Epoch 35/50 | train loss 0.6989, acc 0.9155 | val loss 0.7123, acc 0.9036 | lr 0.02322 | 41.0s
+Epoch 36/50 | train loss 0.6916, acc 0.9190 | val loss 0.7062, acc 0.9126 | lr 0.02062 | 40.9s
+Epoch 37/50 | train loss 0.6809, acc 0.9233 | val loss 0.6893, acc 0.9178 | lr 0.01814 | 38.4s
+Epoch 38/50 | train loss 0.6673, acc 0.9301 | val loss 0.7017, acc 0.9126 | lr 0.01578 | 38.1s
+Epoch 39/50 | train loss 0.6586, acc 0.9342 | val loss 0.6718, acc 0.9272 | lr 0.01356 | 38.8s
+Epoch 40/50 | train loss 0.6488, acc 0.9378 | val loss 0.6851, acc 0.9232 | lr 0.01148 | 38.5s
+Epoch 41/50 | train loss 0.6434, acc 0.9417 | val loss 0.6653, acc 0.9294 | lr 0.00956 | 39.6s
+Epoch 42/50 | train loss 0.6319, acc 0.9453 | val loss 0.6649, acc 0.9314 | lr 0.00779 | 38.9s
+Epoch 43/50 | train loss 0.6271, acc 0.9484 | val loss 0.6665, acc 0.9274 | lr 0.00619 | 38.6s
+Epoch 44/50 | train loss 0.6191, acc 0.9510 | val loss 0.6606, acc 0.9318 | lr 0.00477 | 38.8s
+Epoch 45/50 | train loss 0.6109, acc 0.9560 | val loss 0.6594, acc 0.9326 | lr 0.00352 | 39.0s
+Epoch 46/50 | train loss 0.6052, acc 0.9574 | val loss 0.6538, acc 0.9380 | lr 0.00246 | 39.0s
+Epoch 47/50 | train loss 0.6029, acc 0.9589 | val loss 0.6528, acc 0.9364 | lr 0.00158 | 39.9s
+Epoch 48/50 | train loss 0.5984, acc 0.9604 | val loss 0.6529, acc 0.9362 | lr 0.00090 | 39.5s
+Epoch 49/50 | train loss 0.5975, acc 0.9611 | val loss 0.6513, acc 0.9378 | lr 0.00040 | 39.1s
+Epoch 50/50 | train loss 0.5964, acc 0.9624 | val loss 0.6510, acc 0.9378 | lr 0.00011 | 38.6s
+训练结束：最佳轮次 46，最佳验证准确率 0.9380，总耗时 33.0 分钟。

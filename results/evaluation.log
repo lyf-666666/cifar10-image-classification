@@ -1,0 +1,2 @@
+﻿baseline: test loss=1.1184, test accuracy=0.7745
+improved: test loss=0.2805, test accuracy=0.9342
